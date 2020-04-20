@@ -4,7 +4,18 @@ A powerful tool you can use to stress an ip for up to 500 seconds (please do not
 ------------------------------------------------------------------------------------------------------------------
 Please do not copy and sell the code without my permission. I have truly no way of stopping you, but if we GitHub, want to grow as a community then please don't copy code and sell it without permission for personal gain..........
 ------------------------------------------------------------------------------------------------------------------
-Welcome to _______   __                                            __
+Welcome to ("
+
+
+
+          
+
+
+
+
+
+
+           _______   __                                            __
           /       \ /  |                                          /  |
           $$$$$$$  |$$/  _______    ______   _______    ______   _$$ |_
           $$ |__$$ |/  |/       \  /      \ /       \  /      \ / $$   |
@@ -15,4 +26,4 @@ Welcome to _______   __                                            __
           $$/       $$/ $$/   $$/  $$$$$$$ |$$/   $$/  $$$$$$$/    $$$$/
                                   /  \__$$ |
                                   $$    $$/
-                                   $$$$$$/
+                                   $$$$$$/.  ")
